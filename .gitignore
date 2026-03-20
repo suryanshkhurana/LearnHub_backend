@@ -1,0 +1,74 @@
+# ----------------------
+# Node modules
+# ----------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------
+# Logs
+# ----------------------
+logs/
+*.log
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# IDE files
+# ----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------
+# Build folders (Frontend - Vite)
+# ----------------------
+dist/
+build/
+
+# ----------------------
+# Cache
+# ----------------------
+.cache/
+.parcel-cache/
+.vite/
+
+# ----------------------
+# Coverage
+# ----------------------
+coverage/
+
+# ----------------------
+# MongoDB / Database files (if local)
+# ----------------------
+data/
+*.db
+
+# ----------------------
+# Temporary files
+# ----------------------
+tmp/
+temp/
+
+# ----------------------
+# Next.js (if ever used)
+# ----------------------
+.next/
+
+# ----------------------
+# Misc
+# ----------------------
+*.local
